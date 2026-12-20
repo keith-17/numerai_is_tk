@@ -1,0 +1,20 @@
+# Data & local artifacts (migrated from Data-Projects/.gitignore)
+data_folder/
+reports/
+context/
+results/
+results_numerai_v6.0_all_eras_stride4_baselines_ae_target_bayes/
+Temporary Candidate Results/
+
+# Python / Jupyter / pytest
+__pycache__/
+src/__pycache__/
+tests/__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
